@@ -1,0 +1,15 @@
+main: com.blockmart.ecoshopgui.EcoShopGUI
+name: EcoShopGUI
+version: '1.0.0'
+api-version: '1.20'
+author: harsh
+depend: [Vault]
+commands:
+  shop:
+    description: Opens the shop GUI.
+    usage: /<command>
+    permission: ecoshopgui.shop
+permissions:
+  ecoshopgui.shop:
+    description: Allows players to open the shop GUI.
+    default: true
